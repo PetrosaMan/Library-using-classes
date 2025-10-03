@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library using classes </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <header>Personal Library
+        <div class="addBook">
+            <button id="addBook">Add Book</button>
+        </div>
+    </header>
+
+    <dialog class="dialog">
+        <form id="bookForm" method="dialog">
+            <div class="form-group">
+                <label for="title">Title:</label>
+                <input type="text" id="title" placeholder="Enter book title">
+            </div>
+            <div class="form-group">
+                <label for="author">Author:</label>
+                <input type="text" id="author" placeholder="Enter book author">
+            </div>
+            <div class="form-group">
+                <label for="pages">Pages:</label>
+                <input type="number" id="pages" placeholder="Enter number of pages">
+            </div>
+            <div class="form-group">
+                <label for="read">Read:</label>
+                <input type="checkbox" id="read">
+            </div>
+            <div class="button-group">
+                <input type="submit" id="submitBook"></input>
+            </div>
+        </form>
+    </dialog>
+
+    <main id="container"></main>
+
+    <footer class="footer">by: PetrosaMan Sept 2025</footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

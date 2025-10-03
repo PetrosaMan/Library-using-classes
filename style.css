@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+}
+
+header {
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    background-color: #8181b2;
+    color: yellow;
+    padding: 10px;
+    margin-top: 0px;    
+    border: 1px solid black;
+}
+
+.addBook {
+    display: flex;
+    justify-content: center; 
+    padding: 20px;
+    color: yellow; 
+}
+
+dialog:not([open]) {
+  display: none;
+}
+
+.dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);    
+  border: none;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  width: 300px; 
+  overflow: hidden;
+  background-color: #8181b2;
+}  
+
+.dialog::backdrop {
+  background-color: #a5a5c3;
+  opacity: 0.5;
+}
+
+#bookForm {    
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 200px;    
+}
+
+.form-group {
+    display: flex;
+    margin-bottom: 10px; /* space between groups*/
+    align-self: flex-start;
+    color: yellow;
+}
+
+.form-group label {
+    flex-basis: 120px; /*Give labels a fixed width*/
+    margin-right: 10px; /* Space betwen label and input*/
+    text-align: right; /* Align label text to the right*/
+    align-self: center; /* Vertically align label with input*/
+}
+
+.form-group input {
+    flex-grow: 1; /* Allow input to take up remaining space*/
+    padding: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: yellow;
+}
+
+#container {
+    display: flex;  
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #8181b2;
+    border: 1px solid black;                
+}
+
+#book-card {
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+    align-items: flex-start;        
+    border: 1px solid black;
+    background-color: #a5a5c3;
+    color: yellow;
+    padding: 10px;
+    margin: 10px;
+    width: 300px; 
+    height: 220px;  
+}
+
+.book-actions {
+    display: flex;     
+    align-self:center;
+    gap: 40px;
+} 
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    background-color: #8181b2;
+    width: 100%;
+    height: 50px;     
+    padding-bottom: 10px;
+    color: yellow;
+}
+
+.delete-btn  {
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.read-status-btn {
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;   
+}
+
+#addBook {
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;   
+}
+
+#submitBook {
+    background-color: yellow;
+    color: black;
+    border-radius: 5px;
+    padding: 5px;    
+}
+
+
+
+
+
+
+ 
+
+
